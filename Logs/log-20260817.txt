@@ -1,0 +1,64 @@
+2026-08-17 15:07:57 [Information] Starting web host
+2026-08-17 15:07:59 [Information] Now listening on: "https://localhost:5001"
+2026-08-17 15:07:59 [Information] Now listening on: "http://localhost:5000"
+2026-08-17 15:07:59 [Information] Application started. Press Ctrl+C to shut down.
+2026-08-17 15:07:59 [Information] Hosting environment: "Development"
+2026-08-17 15:07:59 [Information] Content root path: "C:\Users\JtecHN\source\repos\workcat\workcat"
+2026-08-17 15:08:01 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:08:01 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:08:01 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:08:07 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`3[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-08-17 15:08:07 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 6659.5272ms
+2026-08-17 15:08:07 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:08:07 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 - application/json;+charset=utf-8 6723.6944ms
+2026-08-17 15:08:15 [Information] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - -
+2026-08-17 15:08:15 [Information] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - - - 404 0 - 12.0560ms
+2026-08-17 15:09:24 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:09:24 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:09:24 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:09:29 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`3[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-08-17 15:09:29 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 5539.8428ms
+2026-08-17 15:09:29 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:09:30 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 - application/json;+charset=utf-8 5699.5574ms
+2026-08-17 15:16:12 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:16:12 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:16:12 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:16:49 [Information] Executing "FileContentResult", sending file with download name '"ThongKeCatDay_20260701.xlsx"' ...
+2026-08-17 15:16:49 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 36771.3331ms
+2026-08-17 15:16:49 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:16:49 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 7096412 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 36937.6796ms
+2026-08-17 15:23:06 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:23:06 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:23:06 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:23:48 [Information] Executing "FileContentResult", sending file with download name '"ThongKeCatDay_20260701_20260731.xlsx"' ...
+2026-08-17 15:23:48 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 42037.7431ms
+2026-08-17 15:23:48 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:23:48 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 7419532 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 42050.0291ms
+2026-08-17 15:24:57 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:24:57 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:24:57 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:25:20 [Information] Executing "FileContentResult", sending file with download name '"ThongKeCatDay_20260701_20260731.xlsx"' ...
+2026-08-17 15:25:20 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 23443.3627ms
+2026-08-17 15:25:20 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:25:20 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 7413706 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 23453.0130ms
+2026-08-17 15:29:24 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:29:24 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:29:24 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:29:58 [Information] Executing "FileContentResult", sending file with download name '"ThongKeCatDay_20260701_20260731.xlsx"' ...
+2026-08-17 15:29:58 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 34254.2079ms
+2026-08-17 15:29:58 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:29:58 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 7424950 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 34256.4960ms
+2026-08-17 15:38:02 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:38:02 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:38:02 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:38:16 [Information] Executing "FileContentResult", sending file with download name '"ThongKeCatDay_20260701_20260731.xlsx"' ...
+2026-08-17 15:38:16 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 14370.3984ms
+2026-08-17 15:38:16 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:38:16 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 7423649 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 14379.3253ms
+2026-08-17 15:57:41 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - -
+2026-08-17 15:57:41 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:57:41 [Information] Route matched with "{action = \"TongHop\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult TongHop(System.DateTime, System.DateTime, System.String, System.String, System.String, System.String)" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-17 15:59:17 [Information] Executing "FileContentResult", sending file with download name '"ThongKeCatDay_20260701_20260731.xlsx"' ...
+2026-08-17 15:59:18 [Information] Executed action "workcat.Controllers.TongHopCatController.TongHop (workcat)" in 96870.5359ms
+2026-08-17 15:59:18 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.TongHop (workcat)"'
+2026-08-17 15:59:18 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/tong-hop?ngayGioFrom=2026-07-01&ngayGioTo=2026-07-31 - - - 200 27923604 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 96911.0796ms

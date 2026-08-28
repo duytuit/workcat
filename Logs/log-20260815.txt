@@ -1,0 +1,15 @@
+2026-08-15 17:10:01 [Information] Starting web host
+2026-08-15 17:10:03 [Information] Now listening on: "https://localhost:5001"
+2026-08-15 17:10:03 [Information] Now listening on: "http://localhost:5000"
+2026-08-15 17:10:03 [Information] Application started. Press Ctrl+C to shut down.
+2026-08-15 17:10:03 [Information] Hosting environment: "Development"
+2026-08-15 17:10:03 [Information] Content root path: "C:\Users\JtecHN\source\repos\workcat\workcat"
+2026-08-15 17:10:15 [Information] Request starting HTTP/2 GET https://localhost:5001/api/tong-hop-cat/test - -
+2026-08-15 17:10:15 [Information] Executing endpoint '"workcat.Controllers.TongHopCatController.Test (workcat)"'
+2026-08-15 17:10:15 [Information] Route matched with "{action = \"Test\", controller = \"TongHopCat\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult Test()" on controller "workcat.Controllers.TongHopCatController" ("workcat").
+2026-08-15 17:10:52 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`3[[System.Boolean, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-08-15 17:10:52 [Information] Executed action "workcat.Controllers.TongHopCatController.Test (workcat)" in 36366.8104ms
+2026-08-15 17:10:52 [Information] Executed endpoint '"workcat.Controllers.TongHopCatController.Test (workcat)"'
+2026-08-15 17:10:52 [Information] Request finished HTTP/2 GET https://localhost:5001/api/tong-hop-cat/test - - - 200 - application/json;+charset=utf-8 36469.9965ms
+2026-08-15 17:10:52 [Information] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - -
+2026-08-15 17:10:52 [Information] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - - - 404 0 - 5.0730ms
